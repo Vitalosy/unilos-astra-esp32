@@ -1,0 +1,14 @@
+# Секреты Wi-Fi и Telegram
+firmware/esp32_controller/secrets.h
+
+# Сборочные артефакты Arduino / PlatformIO
+.pio/
+build/
+*.bin
+*.elf
+*.map
+
+# Временные файлы ОС и редакторов
+.DS_Store
+Thumbs.db
+~$*.xlsx

@@ -1,0 +1,217 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1800 1140" width="1800" height="1140" font-family="Segoe UI, Arial, sans-serif">
+<rect x="0" y="0" width="1800" height="1140" rx="0" fill="#f8fafc" stroke="none" stroke-width="0"/>
+<rect x="0" y="0" width="1800" height="76" rx="0" fill="#0f172a" stroke="none" stroke-width="0"/>
+<text x="900" y="34" font-size="24" fill="#fff" text-anchor="middle" font-weight="700">Юнилос Астра-Дабл 5–10 (самотёк) — Схема подключения ESP32 v3 (XGZP6847D I2C)</text>
+<text x="900" y="59" font-size="14" fill="#94a3b8" text-anchor="middle">2 реле (R2 SPDT fail-safe + R1 Авария) · RC-снабберы · Аппаратный байпас S1/S2/S3 на 220 В · Без делителя 10k/20k</text>
+<rect x="20" y="92" width="820" height="900" rx="12" fill="#eff6ff" stroke="#93c5fd" stroke-width="2" stroke-dasharray="8,6"/>
+<text x="430" y="118" font-size="15" fill="#1d4ed8" text-anchor="middle" font-weight="700">НИЗКОВОЛЬТНАЯ ЧАСТЬ (3,3 В / 5 В DC)</text>
+<rect x="880" y="92" width="900" height="900" rx="12" fill="#fef2f2" stroke="#fca5a5" stroke-width="2" stroke-dasharray="8,6"/>
+<text x="1330" y="118" font-size="15" fill="#b91c1c" text-anchor="middle" font-weight="700">СИЛОВАЯ ЧАСТЬ 220 В AC (АППАРАТНЫЙ БАЙПАС КАК В ОРИГИНАЛЕ)</text>
+<polyline points="860,92 860,992" fill="none" stroke="#dc2626" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="12,8"/>
+<rect x="846" y="360" width="28" height="364" rx="6" fill="#f8fafc" stroke="none" stroke-width="0"/>
+<text x="860" y="542" font-size="13" font-weight="700" fill="#dc2626" text-anchor="middle" transform="rotate(-90 860 542)">ГАЛЬВАНИЧЕСКАЯ РАЗВЯЗКА 5 В / 220 В</text>
+<rect x="45" y="140" width="290" height="240" rx="10" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<path d="M55,140 h270 a10,10 0 0 1 10,10 v36 h-290 v-36 a10,10 0 0 1 10,-10 z" fill="#0369a1"/>
+<text x="190.0" y="162" font-size="15" fill="#fff" text-anchor="middle" font-weight="700">Датчик XGZP6847D</text>
+<text x="190.0" y="179" font-size="11.5" fill="#e2e8f0" text-anchor="middle">0–40 кПа · I2C (0x6D) · 3,3 В · DIP-6</text>
+<circle cx="335" cy="210" r="4" fill="#7c3aed"/>
+<text x="62" y="215" font-size="13.5" fill="#7c3aed" text-anchor="start" font-weight="700">Pin 1: SCL</text>
+<circle cx="335" cy="240" r="4" fill="#64748b"/>
+<text x="62" y="245" font-size="13.5" fill="#64748b" text-anchor="start" font-weight="700">Pin 2: NC (не подкл.)</text>
+<circle cx="335" cy="270" r="4" fill="#1e293b"/>
+<text x="62" y="275" font-size="13.5" fill="#1e293b" text-anchor="start" font-weight="700">Pin 3: GND</text>
+<circle cx="335" cy="300" r="4" fill="#dc2626"/>
+<text x="62" y="305" font-size="13.5" fill="#dc2626" text-anchor="start" font-weight="700">Pin 4: VDD (+3,3 В)</text>
+<circle cx="335" cy="330" r="4" fill="#ea580c"/>
+<text x="62" y="335" font-size="13.5" fill="#ea580c" text-anchor="start" font-weight="700">Pin 5: SDA</text>
+<circle cx="335" cy="360" r="4" fill="#64748b"/>
+<text x="62" y="365" font-size="13.5" fill="#64748b" text-anchor="start" font-weight="700">Pin 6: NC (не подкл.)</text>
+<rect x="55" y="390" width="270" height="28" rx="6" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/>
+<text x="190.0" y="408.0" font-size="11.5" fill="#92400e" text-anchor="middle" font-weight="700">Крепить штуцером ВНИЗ (от конденсата)!</text>
+<text x="190" y="434" font-size="12.5" fill="#0369a1" text-anchor="middle" font-weight="700">← Трубка от камеры (0–400 мбар)</text>
+<polyline points="335,210 560,210" fill="none" stroke="#7c3aed" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="335,330 560,330" fill="none" stroke="#ea580c" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="335,300 560,300" fill="none" stroke="#dc2626" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="335,270 560,270" fill="none" stroke="#1e293b" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="395" cy="210" r="4" fill="#7c3aed"/>
+<polyline points="395,210 395,186" fill="none" stroke="#7c3aed" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="348" y="160" width="94" height="26" rx="5" fill="#fff7ed" stroke="#ea580c" stroke-width="1.5"/>
+<text x="395" y="177" font-size="11.5" fill="#9a3412" text-anchor="middle" font-weight="700">4,7к → 3V3</text>
+<circle cx="395" cy="330" r="4" fill="#ea580c"/>
+<polyline points="395,330 395,354" fill="none" stroke="#ea580c" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="348" y="354" width="94" height="26" rx="5" fill="#fff7ed" stroke="#ea580c" stroke-width="1.5"/>
+<text x="395" y="371" font-size="11.5" fill="#9a3412" text-anchor="middle" font-weight="700">4,7к → 3V3</text>
+<rect x="560" y="140" width="255" height="395" rx="10" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<path d="M570,140 h235 a10,10 0 0 1 10,10 v36 h-255 v-36 a10,10 0 0 1 10,-10 z" fill="#0f766e"/>
+<text x="687.5" y="162" font-size="15" fill="#fff" text-anchor="middle" font-weight="700">ESP32 DevKit</text>
+<text x="687.5" y="179" font-size="11.5" fill="#e2e8f0" text-anchor="middle">Wi-Fi · OTA · FreeRTOS · WDT 10 с</text>
+<circle cx="560" cy="210" r="4" fill="#7c3aed"/>
+<text x="572" y="215" font-size="13" fill="#7c3aed" text-anchor="start" font-weight="700">GPIO 22 (SCL)</text>
+<circle cx="560" cy="270" r="4" fill="#1e293b"/>
+<text x="572" y="275" font-size="13" fill="#1e293b" text-anchor="start" font-weight="700">GND</text>
+<circle cx="560" cy="300" r="4" fill="#dc2626"/>
+<text x="572" y="305" font-size="13" fill="#dc2626" text-anchor="start" font-weight="700">3V3 (выход)</text>
+<circle cx="560" cy="330" r="4" fill="#ea580c"/>
+<text x="572" y="335" font-size="13" fill="#ea580c" text-anchor="start" font-weight="700">GPIO 21 (SDA)</text>
+<circle cx="560" cy="385" r="4" fill="#0284c7"/>
+<text x="572" y="390" font-size="13" fill="#0284c7" text-anchor="start" font-weight="700">GPIO 32 (поплавок)</text>
+<circle cx="560" cy="445" r="4" fill="#b91c1c"/>
+<text x="572" y="450" font-size="13" fill="#b91c1c" text-anchor="start" font-weight="700">VIN (+5 В)</text>
+<circle cx="815" cy="225" r="4" fill="#2563eb"/>
+<text x="803" y="230" font-size="13" fill="#2563eb" text-anchor="end" font-weight="700">GPIO 25</text>
+<circle cx="815" cy="265" r="4" fill="#7c3aed"/>
+<text x="803" y="270" font-size="13" fill="#7c3aed" text-anchor="end" font-weight="700">GPIO 26</text>
+<rect x="575" y="468" width="225" height="56" rx="6" fill="#f1f5f9" stroke="#64748b" stroke-width="1"/>
+<text x="687" y="486" font-size="11" fill="#0f172a" text-anchor="middle" font-weight="700">≥102 мбар → Прямая (R2 OFF)</text>
+<text x="687" y="501" font-size="11" fill="#0f172a" text-anchor="middle" font-weight="700">≤79 мбар → Обратная (R2 ON)</text>
+<text x="687" y="516" font-size="11" fill="#b91c1c" text-anchor="middle" font-weight="700">Авария: ≥148/≤102 или &lt;23 мбар</text>
+<rect x="45" y="458" width="290" height="96" rx="10" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<path d="M55,458 h270 a10,10 0 0 1 10,10 v36 h-290 v-36 a10,10 0 0 1 10,-10 z" fill="#475569"/>
+<text x="190.0" y="480" font-size="15" fill="#fff" text-anchor="middle" font-weight="700">Опция: поплавок (дублёр)</text>
+<text x="190.0" y="497" font-size="11.5" fill="#e2e8f0" text-anchor="middle">Сухой контакт (выше 150 см)</text>
+<text x="190" y="524" font-size="12" fill="#334155" text-anchor="middle">Замыкается на GND при переливе</text>
+<polyline points="335,505 420,505 420,385 560,385" fill="none" stroke="#0284c7" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6,4"/>
+<polyline points="335,530 370,530 370,692" fill="none" stroke="#1e293b" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6,4"/>
+<rect x="45" y="595" width="305" height="195" rx="10" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<path d="M55,595 h285 a10,10 0 0 1 10,10 v36 h-305 v-36 a10,10 0 0 1 10,-10 z" fill="#9a3412"/>
+<text x="197.5" y="617" font-size="15" fill="#fff" text-anchor="middle" font-weight="700">БП Mean Well IRM-10-5</text>
+<text x="197.5" y="634" font-size="11.5" fill="#e2e8f0" text-anchor="middle">220 В AC → 5 В DC, 2 А (запас)</text>
+<text x="62" y="668" font-size="13" fill="#dc2626" text-anchor="start" font-weight="700">+5 В DC → ESP32 VIN, Реле VCC</text>
+<text x="62" y="698" font-size="13" fill="#1e293b" text-anchor="start" font-weight="700">GND → общая земля</text>
+<text x="62" y="735" font-size="12" fill="#475569" text-anchor="start">У VIN/GND: 470 мкФ + 0,1 мкФ</text>
+<text x="62" y="765" font-size="12.5" fill="#9a3412" text-anchor="start" font-weight="700">Вход 220 В: L через F1 1 А, N</text>
+<rect x="385" y="748" width="120" height="30" rx="5" fill="#fee2e2" stroke="#b91c1c" stroke-width="1.5"/>
+<text x="445" y="768" font-size="12" fill="#991b1b" text-anchor="middle" font-weight="700">F1: пред. 1 А</text>
+<polyline points="350,662 480,662 480,445 560,445" fill="none" stroke="#dc2626" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="480" cy="662" r="4.5" fill="#dc2626"/>
+<polyline points="480,662 560,662" fill="none" stroke="#dc2626" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="350,692 460,692 460,270" fill="none" stroke="#1e293b" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="460" cy="270" r="4.5" fill="#1e293b"/>
+<circle cx="460" cy="692" r="4.5" fill="#1e293b"/>
+<polyline points="460,692 560,692" fill="none" stroke="#1e293b" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="370" cy="692" r="4.5" fill="#1e293b"/>
+<rect x="560" y="580" width="265" height="370" rx="10" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<path d="M570,580 h245 a10,10 0 0 1 10,10 v36 h-265 v-36 a10,10 0 0 1 10,-10 z" fill="#1e3a8a"/>
+<text x="692.5" y="602" font-size="15" fill="#fff" text-anchor="middle" font-weight="700">Модуль 2 реле 5 В</text>
+<text x="692.5" y="619" font-size="11.5" fill="#e2e8f0" text-anchor="middle">10 А · Low-Trigger · опторазвязка</text>
+<text x="572" y="667" font-size="12.5" fill="#dc2626" text-anchor="start" font-weight="700">VCC (+5 В)</text>
+<circle cx="560" cy="662" r="4" fill="#dc2626"/>
+<text x="572" y="697" font-size="12.5" fill="#1e293b" text-anchor="start" font-weight="700">GND</text>
+<circle cx="560" cy="692" r="4" fill="#1e293b"/>
+<text x="572" y="740" font-size="12.5" fill="#2563eb" text-anchor="start" font-weight="700">IN1 (R1 Авария)</text>
+<circle cx="560" cy="735" r="4" fill="#2563eb"/>
+<text x="572" y="780" font-size="12.5" fill="#7c3aed" text-anchor="start" font-weight="700">IN2 (R2 Фаза)</text>
+<circle cx="560" cy="775" r="4" fill="#7c3aed"/>
+<polyline points="815,225 835,225 835,552 535,552 535,735 560,735" fill="none" stroke="#2563eb" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="815,265 828,265 828,562 522,562 522,775 560,775" fill="none" stroke="#7c3aed" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="695" y="645" width="118" height="100" rx="6" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/>
+<text x="754" y="665" font-size="12" fill="#991b1b" text-anchor="middle" font-weight="700">R1 (Авария)</text>
+<text x="805" y="695" font-size="12" fill="#9a3412" text-anchor="end" font-weight="700">COM1</text>
+<circle cx="825" cy="690" r="4" fill="#9a3412"/>
+<text x="805" y="725" font-size="12" fill="#dc2626" text-anchor="end" font-weight="700">NO1</text>
+<circle cx="825" cy="720" r="4" fill="#dc2626"/>
+<rect x="695" y="770" width="118" height="155" rx="6" fill="#eff6ff" stroke="#1d4ed8" stroke-width="1.5"/>
+<text x="754" y="790" font-size="12" fill="#1e3a8a" text-anchor="middle" font-weight="700">R2 (SPDT)</text>
+<text x="805" y="825" font-size="12" fill="#9a3412" text-anchor="end" font-weight="700">COM2</text>
+<circle cx="825" cy="820" r="4" fill="#9a3412"/>
+<text x="805" y="865" font-size="11.5" fill="#166534" text-anchor="end" font-weight="700">NC2 (Прям.)</text>
+<circle cx="825" cy="860" r="4" fill="#16a34a"/>
+<text x="805" y="905" font-size="11.5" fill="#0369a1" text-anchor="end" font-weight="700">NO2 (Обр.)</text>
+<circle cx="825" cy="900" r="4" fill="#0284c7"/>
+<rect x="910" y="140" width="390" height="150" rx="10" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<path d="M920,140 h370 a10,10 0 0 1 10,10 v36 h-390 v-36 a10,10 0 0 1 10,-10 z" fill="#7f1d1d"/>
+<text x="1105.0" y="162" font-size="15" fill="#fff" text-anchor="middle" font-weight="700">Ввод 220 В (клеммы 13–24)</text>
+<text x="1105.0" y="179" font-size="11.5" fill="#e2e8f0" text-anchor="middle">Через автомат + УЗО 10–30 мА в щитке!</text>
+<text x="930" y="212" font-size="14" fill="#9a3412" text-anchor="start" font-weight="700">L (ВВОД) → кл. 17</text>
+<text x="930" y="242" font-size="14" fill="#0284c7" text-anchor="start" font-weight="700">N (ВВОД) → шина N (кл. 13–16)</text>
+<text x="930" y="272" font-size="14" fill="#16a34a" text-anchor="start" font-weight="700">PE (Земля) → шина PE (кл. 19–22)</text>
+<rect x="1350" y="140" width="405" height="150" rx="10" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<path d="M1360,140 h385 a10,10 0 0 1 10,10 v36 h-405 v-36 a10,10 0 0 1 10,-10 z" fill="#166534"/>
+<text x="1552.5" y="162" font-size="15" fill="#fff" text-anchor="middle" font-weight="700">S1 «СЕТЬ / КОМПР.» (15 А)</text>
+<text x="1552.5" y="179" font-size="11.5" fill="#e2e8f0" text-anchor="middle">ON-OFF 250 В · Зелёный с подсветкой</text>
+<text x="1370" y="212" font-size="13.5" fill="#9a3412" text-anchor="start" font-weight="700">Вход: L от кл. 17 → Выход: L_sw (кл. 2)</text>
+<text x="1370" y="242" font-size="13" fill="#334155" text-anchor="start">Питает: F1→БП, COM1, COM2 и S2</text>
+<rect x="1370" y="255" width="365" height="24" rx="6" fill="#dcfce7" stroke="#16a34a" stroke-width="1.5"/>
+<text x="1552.5" y="271.0" font-size="11.5" fill="#166534" text-anchor="middle" font-weight="700">Рубит ВСЮ станцию при откачке ила!</text>
+<polyline points="1300,207 1350,207" fill="none" stroke="#9a3412" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1550,290 1550,320 900,320 900,820" fill="none" stroke="#9a3412" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="900" cy="320" r="4.5" fill="#9a3412"/>
+<polyline points="900,690 825,690" fill="none" stroke="#9a3412" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="900" cy="690" r="4.5" fill="#9a3412"/>
+<polyline points="900,820 825,820" fill="none" stroke="#9a3412" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="900,820 900,968 445,968 445,778" fill="none" stroke="#9a3412" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="900" cy="820" r="4.5" fill="#9a3412"/>
+<polyline points="385,763 350,763" fill="none" stroke="#9a3412" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="910,237 892,237 892,980 200,980 200,790" fill="none" stroke="#0284c7" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6,4"/>
+<rect x="935" y="355" width="420" height="300" rx="10" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<path d="M945,355 h400 a10,10 0 0 1 10,10 v36 h-420 v-36 a10,10 0 0 1 10,-10 z" fill="#b45309"/>
+<text x="1145.0" y="377" font-size="15" fill="#fff" text-anchor="middle" font-weight="700">Аппаратный байпас: S3 + S2</text>
+<text x="1145.0" y="394" font-size="11.5" fill="#e2e8f0" text-anchor="middle">S3 «АВТО/РУЧН.» (DPDT) · S2 «ПРЯМ./ОБР.»</text>
+<rect x="955" y="420" width="380" height="90" rx="6" fill="#ecfdf5" stroke="#16a34a" stroke-width="1.5"/>
+<text x="970" y="444" font-size="13.5" fill="#166534" text-anchor="start" font-weight="700">Режим АВТО (от реле R2):</text>
+<text x="970" y="468" font-size="13" fill="#0f172a" text-anchor="start">• R2 NC2 (кл. 10) → кл. 18 (К1 Прямая)</text>
+<text x="970" y="492" font-size="13" fill="#0f172a" text-anchor="start">• R2 NO2 (кл. 8) → кл. 6 (К2 Обратная)</text>
+<rect x="955" y="525" width="380" height="82" rx="6" fill="#fff7ed" stroke="#d97706" stroke-width="1.5"/>
+<text x="970" y="549" font-size="13.5" fill="#92400e" text-anchor="start" font-weight="700">Режим РУЧН. (в обход ESP32 и реле!):</text>
+<text x="970" y="573" font-size="13" fill="#0f172a" text-anchor="start">• L_sw → S2 → кл. 18 или кл. 6 + лампа L1</text>
+<text x="970" y="595" font-size="12.5" fill="#b45309" text-anchor="start" font-weight="700">• Работает даже при мёртвом ESP32!</text>
+<rect x="955" y="618" width="380" height="26" rx="6" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/>
+<text x="1145.0" y="635.0" font-size="11.5" fill="#92400e" text-anchor="middle" font-weight="700">L_sw заведена на S2 от шины кл. 2</text>
+<polyline points="1145,320 1145,355" fill="none" stroke="#9a3412" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="1145" cy="320" r="4.5" fill="#9a3412"/>
+<polyline points="825,860 918,860 918,464 955,464" fill="none" stroke="#16a34a" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="825,900 928,900 928,488 955,488" fill="none" stroke="#0284c7" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="955" y="690" width="400" height="92" rx="8" fill="#fef9c3" stroke="#ca8a04" stroke-width="2"/>
+<text x="1155" y="718" font-size="14" fill="#854d0e" text-anchor="middle" font-weight="700">RC-СНАББЕРЫ × 2 шт. (ОБЯЗАТЕЛЬНО!)</text>
+<text x="1155" y="742" font-size="13" fill="#0f172a" text-anchor="middle">100 Ом (1–2 Вт) + 0,1 мкФ 275 В AC (X2)</text>
+<text x="1155" y="764" font-size="12" fill="#713f12" text-anchor="middle">Параллельно контактам реле / обмоткам К1 и К2</text>
+<rect x="1405" y="355" width="350" height="165" rx="10" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<path d="M1415,355 h330 a10,10 0 0 1 10,10 v36 h-350 v-36 a10,10 0 0 1 10,-10 z" fill="#0369a1"/>
+<text x="1580.0" y="377" font-size="15" fill="#fff" text-anchor="middle" font-weight="700">Компрессор 1 — ПРЯМАЯ</text>
+<text x="1580.0" y="394" font-size="11.5" fill="#e2e8f0" text-anchor="middle">ПВС 3×0,75 · от R2 NC2 (кл. 18)</text>
+<text x="1425" y="428" font-size="14" fill="#9a3412" text-anchor="start" font-weight="700">L (фаза) ← кл. 18</text>
+<text x="1425" y="455" font-size="13.5" fill="#0284c7" text-anchor="start">N (ноль) ← кл. 15</text>
+<text x="1425" y="480" font-size="13.5" fill="#16a34a" text-anchor="start">PE (земля) ← кл. 21</text>
+<rect x="1575" y="420" width="165" height="28" rx="6" fill="#dcfce7" stroke="#16a34a" stroke-width="1.5"/>
+<text x="1657.5" y="438.0" font-size="11.5" fill="#166534" text-anchor="middle" font-weight="700">FAIL-SAFE (R2 OFF)</text>
+<polyline points="1335,464 1380,464 1380,423 1405,423" fill="none" stroke="#16a34a" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="1405" y="550" width="350" height="175" rx="10" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<path d="M1415,550 h330 a10,10 0 0 1 10,10 v36 h-350 v-36 a10,10 0 0 1 10,-10 z" fill="#0d9488"/>
+<text x="1580.0" y="572" font-size="15" fill="#fff" text-anchor="middle" font-weight="700">Компрессор 2 — ОБРАТНАЯ</text>
+<text x="1580.0" y="589" font-size="11.5" fill="#e2e8f0" text-anchor="middle">ПВС 3×0,75 · от R2 NO2 (кл. 6)</text>
+<text x="1425" y="622" font-size="13.5" fill="#9a3412" text-anchor="start" font-weight="700">L (фаза) ← кл. 6 (верхн. колодка!)</text>
+<text x="1425" y="648" font-size="12.5" fill="#166534" text-anchor="start" font-weight="700">+ лампа L2 «Обрат.» (зел.) на N</text>
+<text x="1425" y="675" font-size="13.5" fill="#0284c7" text-anchor="start">N (ноль) ← кл. 16</text>
+<text x="1425" y="700" font-size="13.5" fill="#16a34a" text-anchor="start">PE (земля) ← кл. 22</text>
+<polyline points="1335,488 1372,488 1372,618 1405,618" fill="none" stroke="#0284c7" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="1405" y="760" width="350" height="175" rx="10" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<path d="M1415,760 h330 a10,10 0 0 1 10,10 v36 h-350 v-36 a10,10 0 0 1 10,-10 z" fill="#b91c1c"/>
+<text x="1580.0" y="782" font-size="15" fill="#fff" text-anchor="middle" font-weight="700">Аварийная сигнализация</text>
+<text x="1580.0" y="799" font-size="11.5" fill="#e2e8f0" text-anchor="middle">L3 на крышке + внешняя лампа 2-жил.</text>
+<text x="1425" y="832" font-size="13" fill="#dc2626" text-anchor="start" font-weight="700">L (фаза) ← кл. 24 и кл. 12 (от R1 NO1)</text>
+<text x="1425" y="862" font-size="13.5" fill="#0284c7" text-anchor="start">N (ноль) ← любая из кл. 13–16</text>
+<text x="1425" y="892" font-size="12.5" fill="#475569" text-anchor="start">Ваш отдельный 2-жильный кабель</text>
+<text x="1425" y="916" font-size="12" fill="#991b1b" text-anchor="start" font-weight="700">Горит при переливе ИЛИ &lt;23 мбар</text>
+<polyline points="825,720 882,720 882,828 1405,828" fill="none" stroke="#dc2626" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="20" y="1008" width="1760" height="114" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+<text x="42" y="1036" font-size="13.5" fill="#0f172a" text-anchor="start" font-weight="700">Цвета проводов:</text>
+<polyline points="190,1031 216,1031" fill="none" stroke="#dc2626" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="224" y="1036" font-size="12.5" fill="#334155" text-anchor="start">+5 В / +3,3 В DC</text>
+<polyline points="386,1031 412,1031" fill="none" stroke="#1e293b" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="420" y="1036" font-size="12.5" fill="#334155" text-anchor="start">GND (0 В)</text>
+<polyline points="582,1031 608,1031" fill="none" stroke="#ea580c" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="616" y="1036" font-size="12.5" fill="#334155" text-anchor="start">I2C SDA</text>
+<polyline points="778,1031 804,1031" fill="none" stroke="#7c3aed" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="812" y="1036" font-size="12.5" fill="#334155" text-anchor="start">I2C SCL / GPIO 26</text>
+<polyline points="974,1031 1000,1031" fill="none" stroke="#2563eb" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1008" y="1036" font-size="12.5" fill="#334155" text-anchor="start">GPIO 25 (R1)</text>
+<polyline points="1170,1031 1196,1031" fill="none" stroke="#9a3412" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1204" y="1036" font-size="12.5" fill="#334155" text-anchor="start">Фаза 220 В (L)</text>
+<polyline points="1366,1031 1392,1031" fill="none" stroke="#0284c7" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1400" y="1036" font-size="12.5" fill="#334155" text-anchor="start">Ноль 220 В (N) / Обр.</text>
+<polyline points="1562,1031 1588,1031" fill="none" stroke="#16a34a" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1596" y="1036" font-size="12.5" fill="#334155" text-anchor="start">Земля (PE) / Прямая</text>
+<text x="42" y="1072" font-size="13.5" fill="#b91c1c" text-anchor="start" font-weight="700">Безопасность и монтаж:</text>
+<text x="235" y="1072" font-size="13" fill="#334155" text-anchor="start">1. Все работы на 220 В — только при обесточенном вводе.  2. Без проводов Dupont в финале — только пайка и клеммы TB-1512.  3. Сальники PG9 — строго снизу.</text>
+<text x="235" y="1098" font-size="13" fill="#334155" text-anchor="start">4. Покрыть плату лаком PLASTIK-71 в 2 слоя (предварительно заклеить штуцер XGZP6847D, USB ESP32 и контакты реле!).  5. Штатную плату оставить в резерве.</text>
+</svg>

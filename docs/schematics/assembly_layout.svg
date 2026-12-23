@@ -1,0 +1,254 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1800 1140" width="1800" height="1140" font-family="Segoe UI, Arial, sans-serif">
+<rect x="0" y="0" width="1800" height="1140" rx="0" fill="#f8fafc" stroke="none" stroke-width="0"/>
+<rect x="0" y="0" width="1800" height="76" rx="0" fill="#0f172a" stroke="none" stroke-width="0"/>
+<text x="900" y="34" font-size="24" fill="#fff" text-anchor="middle" font-weight="700">Схема сборки и компоновки внутри корпуса (220 × 170 × 80 мм)</text>
+<text x="900" y="59" font-size="14" fill="#94a3b8" text-anchor="middle">Вид сверху (крышка снята) · Масштаб в мм · Пошаговый порядок сборки и номера деталей по BOM</text>
+<text x="545" y="102" font-size="14.5" fill="#1e293b" text-anchor="middle" font-weight="700">ВИД СПЕРЕДИ / СВЕРХУ (ОСНОВАНИЕ, КРЫШКА СНЯТА)</text>
+<rect x="95.92500000000001" y="734.6" width="63.9" height="78.1" rx="6" fill="#cbd5e1" stroke="#475569" stroke-width="1.5"/>
+<circle cx="120.77500000000003" cy="773.65" r="9.7625" fill="#f8fafc" stroke="#475569" stroke-width="1.5"/>
+<rect x="95.92500000000001" y="287.3" width="63.9" height="78.1" rx="6" fill="#cbd5e1" stroke="#475569" stroke-width="1.5"/>
+<circle cx="120.77500000000003" cy="326.35" r="9.7625" fill="#f8fafc" stroke="#475569" stroke-width="1.5"/>
+<rect x="930.175" y="734.6" width="63.9" height="78.1" rx="6" fill="#cbd5e1" stroke="#475569" stroke-width="1.5"/>
+<circle cx="969.2249999999999" cy="773.65" r="9.7625" fill="#f8fafc" stroke="#475569" stroke-width="1.5"/>
+<rect x="930.175" y="287.3" width="63.9" height="78.1" rx="6" fill="#cbd5e1" stroke="#475569" stroke-width="1.5"/>
+<circle cx="969.2249999999999" cy="326.35" r="9.7625" fill="#f8fafc" stroke="#475569" stroke-width="1.5"/>
+<rect x="154.5" y="248.25" width="781.0" height="603.5" rx="20" fill="#e2e8f0" stroke="#334155" stroke-width="3"/>
+<rect x="169.765" y="263.515" width="750.47" height="572.97" rx="14" fill="none" stroke="#dc2626" stroke-width="1.5" stroke-dasharray="6,4"/>
+<rect x="182.90000000000003" y="276.65000000000003" width="724.1999999999999" height="546.6999999999999" rx="10" fill="#ffffff" stroke="#64748b" stroke-width="1.5"/>
+<rect x="197.10000000000002" y="290.85" width="355.0" height="518.3" rx="4" fill="#eff6ff" stroke="none" stroke-width="0"/>
+<rect x="559.2" y="290.85" width="340.79999999999995" height="518.3" rx="4" fill="#fef2f2" stroke="none" stroke-width="0"/>
+<line x1="552.1" y1="283.75" x2="552.1" y2="816.25" stroke="#dc2626" stroke-width="2.5" stroke-dasharray="8,6"/>
+<text x="374.6" y="791.4" font-size="11" fill="#1d4ed8" text-anchor="middle" font-weight="700">ЗОНА 3,3–5 В DC</text>
+<text x="729.6" y="301.5" font-size="11" fill="#b91c1c" text-anchor="middle" font-weight="700">ЗОНА 220 В AC</text>
+<circle cx="174.02500000000003" cy="832.2249999999999" r="15.620000000000001" fill="#94a3b8" stroke="#334155" stroke-width="1.5"/>
+<circle cx="174.02500000000003" cy="832.2249999999999" r="7.455" fill="#1e293b"/>
+<circle cx="174.02500000000003" cy="267.77500000000003" r="15.620000000000001" fill="#94a3b8" stroke="#334155" stroke-width="1.5"/>
+<circle cx="174.02500000000003" cy="267.77500000000003" r="7.455" fill="#1e293b"/>
+<circle cx="545.0" cy="832.2249999999999" r="15.620000000000001" fill="#94a3b8" stroke="#334155" stroke-width="1.5"/>
+<circle cx="545.0" cy="832.2249999999999" r="7.455" fill="#1e293b"/>
+<circle cx="545.0" cy="267.77500000000003" r="15.620000000000001" fill="#94a3b8" stroke="#334155" stroke-width="1.5"/>
+<circle cx="545.0" cy="267.77500000000003" r="7.455" fill="#1e293b"/>
+<circle cx="915.9749999999999" cy="832.2249999999999" r="15.620000000000001" fill="#94a3b8" stroke="#334155" stroke-width="1.5"/>
+<circle cx="915.9749999999999" cy="832.2249999999999" r="7.455" fill="#1e293b"/>
+<circle cx="915.9749999999999" cy="267.77500000000003" r="15.620000000000001" fill="#94a3b8" stroke="#334155" stroke-width="1.5"/>
+<circle cx="915.9749999999999" cy="267.77500000000003" r="7.455" fill="#1e293b"/>
+<rect x="264.55" y="368.95000000000005" width="248.5" height="319.5" rx="4" fill="#dcfce7" stroke="#15803d" stroke-width="2.5"/>
+<text x="445.6" y="635.2" font-size="11" fill="#166534" text-anchor="middle" font-weight="700">Макетка 70×90</text>
+<circle cx="275.2" cy="677.8" r="4.5" fill="#fff" stroke="#15803d" stroke-width="1.5"/>
+<circle cx="275.2" cy="379.6" r="4.5" fill="#fff" stroke="#15803d" stroke-width="1.5"/>
+<circle cx="502.4" cy="677.8" r="4.5" fill="#fff" stroke="#15803d" stroke-width="1.5"/>
+<circle cx="502.4" cy="379.6" r="4.5" fill="#fff" stroke="#15803d" stroke-width="1.5"/>
+<circle cx="282.3" cy="663.6" r="13" fill="#15803d" stroke="#fff" stroke-width="2"/>
+<text x="282.3" y="668.1" font-size="13" fill="#fff" text-anchor="middle" font-weight="700">1</text>
+<rect x="395.9" y="395.57500000000005" width="99.39999999999999" height="195.25" rx="4" fill="#0f172a" stroke="#38bdf8" stroke-width="2"/>
+<text x="445.6" y="482.55" font-size="13" fill="#fff" text-anchor="middle" font-weight="700">ESP32</text>
+<text x="445.6" y="503.85" font-size="11" fill="#94a3b8" text-anchor="middle">DevKit</text>
+<text x="445.6" y="418.65" font-size="10" fill="#38bdf8" text-anchor="middle" font-weight="700">USB ↑</text>
+<text x="445.6" y="567.75" font-size="10" fill="#34d399" text-anchor="middle" font-weight="700">Wi-Fi</text>
+<circle cx="481.1" cy="408.0" r="13" fill="#0f766e" stroke="#fff" stroke-width="2"/>
+<text x="481.1" y="412.5" font-size="13" fill="#fff" text-anchor="middle" font-weight="700">2</text>
+<rect x="279.815" y="504.3825" width="90.16999999999999" height="162.235" rx="3" fill="#334155" stroke="#0f172a" stroke-width="2"/>
+<text x="324.9" y="574.85" font-size="11" fill="#fff" text-anchor="middle" font-weight="700">IRM-10-5</text>
+<text x="324.9" y="596.15" font-size="10" fill="#cbd5e1" text-anchor="middle">5 В / 2 А</text>
+<text x="324.9" y="645.85" font-size="9" fill="#fca5a5" text-anchor="middle" font-weight="700">AC 220</text>
+<text x="324.9" y="521.6" font-size="9" fill="#86efac" text-anchor="middle" font-weight="700">+5V DC</text>
+<circle cx="296.5" cy="518.05" r="13" fill="#9a3412" stroke="#fff" stroke-width="2"/>
+<text x="296.5" y="522.55" font-size="13" fill="#fff" text-anchor="middle" font-weight="700">3</text>
+<rect x="300.05" y="411.55" width="49.699999999999996" height="63.9" rx="3" fill="#0284c7" stroke="#0369a1" stroke-width="2"/>
+<text x="324.9" y="439.95" font-size="9.5" fill="#fff" text-anchor="middle" font-weight="700">XGZP</text>
+<text x="324.9" y="461.25" font-size="11" fill="#fef08a" text-anchor="middle" font-weight="700">↓</text>
+<circle cx="324.9" cy="397.35" r="13" fill="#0369a1" stroke="#fff" stroke-width="2"/>
+<text x="324.9" y="401.85" font-size="13" fill="#fff" text-anchor="middle" font-weight="700">4</text>
+<rect x="363.95000000000005" y="418.65" width="35.5" height="49.699999999999996" rx="2" fill="#ffedd5" stroke="#ea580c" stroke-width="1.5"/>
+<text x="381.70000000000005" y="447.05" font-size="8" fill="#9a3412" text-anchor="middle" font-weight="700">4.7к</text>
+<circle cx="381.70000000000005" cy="404.45000000000005" r="13" fill="#ea580c" stroke="#fff" stroke-width="2"/>
+<text x="381.70000000000005" y="408.95000000000005" font-size="13" fill="#fff" text-anchor="middle" font-weight="700">5</text>
+<rect x="633.75" y="360.07500000000005" width="177.5" height="138.45" rx="4" fill="#1d4ed8" stroke="#1e3a8a" stroke-width="2.5"/>
+<rect x="651.5" y="390.25" width="63.9" height="78.1" rx="2" fill="#3b82f6" stroke="#bfdbfe" stroke-width="1.5"/>
+<text x="683.45" y="429.3" font-size="12" fill="#fff" text-anchor="middle" font-weight="700">R1</text>
+<rect x="729.6" y="390.25" width="63.9" height="78.1" rx="2" fill="#3b82f6" stroke="#bfdbfe" stroke-width="1.5"/>
+<text x="761.55" y="429.3" font-size="12" fill="#fff" text-anchor="middle" font-weight="700">R2</text>
+<text x="722.5" y="482.55" font-size="9.5" fill="#e0f2fe" text-anchor="middle" font-weight="700">2 кан. 5 В (44.5×33.5)</text>
+<circle cx="800.6" cy="376.05" r="13" fill="#1e3a8a" stroke="#fff" stroke-width="2"/>
+<text x="800.6" y="380.55" font-size="13" fill="#fff" text-anchor="middle" font-weight="700">6</text>
+<rect x="605.35" y="551.775" width="106.5" height="53.25" rx="3" fill="#fef08a" stroke="#ca8a04" stroke-width="2"/>
+<text x="658.6" y="581.95" font-size="11" fill="#854d0e" text-anchor="middle" font-weight="700">RC-1</text>
+<rect x="733.15" y="551.775" width="106.5" height="53.25" rx="3" fill="#fef08a" stroke="#ca8a04" stroke-width="2"/>
+<text x="786.4" y="581.95" font-size="11" fill="#854d0e" text-anchor="middle" font-weight="700">RC-2</text>
+<circle cx="722.5" cy="578.4" r="13" fill="#ca8a04" stroke="#fff" stroke-width="2"/>
+<text x="722.5" y="582.9" font-size="13" fill="#fff" text-anchor="middle" font-weight="700">7</text>
+<rect x="303.6" y="695.55" width="113.6" height="35.5" rx="3" fill="#fee2e2" stroke="#dc2626" stroke-width="1.5"/>
+<text x="360.4" y="716.85" font-size="10" fill="#991b1b" text-anchor="middle" font-weight="700">F1: 1 А</text>
+<circle cx="296.5" cy="713.3" r="13" fill="#dc2626" stroke="#fff" stroke-width="2"/>
+<text x="296.5" y="717.8" font-size="13" fill="#fff" text-anchor="middle" font-weight="700">8</text>
+<rect x="427.85" y="713.3" width="447.29999999999995" height="71.0" rx="3" fill="#1e293b" stroke="#0f172a" stroke-width="2"/>
+<text x="447.375" y="752.35" font-size="9" fill="#e2e8f0" text-anchor="middle" font-weight="700">13</text>
+<text x="484.4725" y="752.35" font-size="9" fill="#e2e8f0" text-anchor="middle" font-weight="700">14</text>
+<text x="521.57" y="752.35" font-size="9" fill="#e2e8f0" text-anchor="middle" font-weight="700">15</text>
+<text x="558.6675" y="752.35" font-size="9" fill="#e2e8f0" text-anchor="middle" font-weight="700">16</text>
+<text x="595.765" y="752.35" font-size="9" fill="#e2e8f0" text-anchor="middle" font-weight="700">17</text>
+<text x="632.8625" y="752.35" font-size="9" fill="#e2e8f0" text-anchor="middle" font-weight="700">18</text>
+<text x="669.96" y="752.35" font-size="9" fill="#e2e8f0" text-anchor="middle" font-weight="700">19</text>
+<text x="707.0574999999999" y="752.35" font-size="9" fill="#e2e8f0" text-anchor="middle" font-weight="700">20</text>
+<text x="744.155" y="752.35" font-size="9" fill="#e2e8f0" text-anchor="middle" font-weight="700">21</text>
+<text x="781.2524999999999" y="752.35" font-size="9" fill="#e2e8f0" text-anchor="middle" font-weight="700">22</text>
+<text x="818.3499999999999" y="752.35" font-size="9" fill="#e2e8f0" text-anchor="middle" font-weight="700">23</text>
+<text x="855.4475" y="752.35" font-size="9" fill="#e2e8f0" text-anchor="middle" font-weight="700">24</text>
+<text x="651.5" y="702.65" font-size="10.5" fill="#0f172a" text-anchor="middle" font-weight="700">TB-1512: силовые клеммы 13–24</text>
+<circle cx="860.95" cy="706.2" r="13" fill="#0f172a" stroke="#fff" stroke-width="2"/>
+<text x="860.95" y="710.7" font-size="13" fill="#fff" text-anchor="middle" font-weight="700">9</text>
+<rect x="349.75" y="290.85" width="447.29999999999995" height="71.0" rx="3" fill="#1e293b" stroke="#0f172a" stroke-width="2"/>
+<text x="369.275" y="329.9" font-size="9" fill="#e2e8f0" text-anchor="middle" font-weight="700">1</text>
+<text x="406.37250000000006" y="329.9" font-size="9" fill="#e2e8f0" text-anchor="middle" font-weight="700">2</text>
+<text x="443.47" y="329.9" font-size="9" fill="#e2e8f0" text-anchor="middle" font-weight="700">3</text>
+<text x="480.5675" y="329.9" font-size="9" fill="#e2e8f0" text-anchor="middle" font-weight="700">4</text>
+<text x="517.665" y="329.9" font-size="9" fill="#e2e8f0" text-anchor="middle" font-weight="700">5</text>
+<text x="554.7625" y="329.9" font-size="9" fill="#e2e8f0" text-anchor="middle" font-weight="700">6</text>
+<text x="591.86" y="329.9" font-size="9" fill="#e2e8f0" text-anchor="middle" font-weight="700">7</text>
+<text x="628.9575" y="329.9" font-size="9" fill="#e2e8f0" text-anchor="middle" font-weight="700">8</text>
+<text x="666.055" y="329.9" font-size="9" fill="#e2e8f0" text-anchor="middle" font-weight="700">9</text>
+<text x="703.1524999999999" y="329.9" font-size="9" fill="#e2e8f0" text-anchor="middle" font-weight="700">10</text>
+<text x="740.25" y="329.9" font-size="9" fill="#e2e8f0" text-anchor="middle" font-weight="700">11</text>
+<text x="777.3475" y="329.9" font-size="9" fill="#e2e8f0" text-anchor="middle" font-weight="700">12</text>
+<text x="573.4" y="281.975" font-size="9.5" fill="#0f172a" text-anchor="middle" font-weight="700">TB-1512: клеммы 1–12</text>
+<circle cx="324.9" cy="326.35" r="13" fill="#0f172a" stroke="#fff" stroke-width="2"/>
+<text x="324.9" y="330.85" font-size="13" fill="#fff" text-anchor="middle" font-weight="700">10</text>
+<rect x="230.47000000000003" y="198.55" width="75.25999999999999" height="49.699999999999996" rx="2" fill="#16a34a" stroke="#0f172a" stroke-width="1.5"/>
+<text x="268.1" y="184.35000000000002" font-size="10.5" fill="#16a34a" text-anchor="middle" font-weight="700">S1</text>
+<text x="268.1" y="164.82500000000005" font-size="9.5" fill="#475569" text-anchor="middle">Сеть</text>
+<rect x="333.42" y="198.55" width="75.25999999999999" height="49.699999999999996" rx="2" fill="#334155" stroke="#0f172a" stroke-width="1.5"/>
+<text x="371.05" y="184.35000000000002" font-size="10.5" fill="#334155" text-anchor="middle" font-weight="700">S3</text>
+<text x="371.05" y="164.82500000000005" font-size="9.5" fill="#475569" text-anchor="middle">Авт/Руч</text>
+<rect x="432.82" y="198.55" width="75.25999999999999" height="49.699999999999996" rx="2" fill="#334155" stroke="#0f172a" stroke-width="1.5"/>
+<text x="470.45" y="184.35000000000002" font-size="10.5" fill="#334155" text-anchor="middle" font-weight="700">S2</text>
+<text x="470.45" y="164.82500000000005" font-size="9.5" fill="#475569" text-anchor="middle">Пр/Обр</text>
+<circle cx="630.2" cy="223.40000000000003" r="28.755" fill="#dc2626" stroke="#0f172a" stroke-width="1.8"/>
+<text x="630.2" y="184.35000000000002" font-size="10.5" fill="#dc2626" text-anchor="middle" font-weight="700">L1</text>
+<text x="630.2" y="164.82500000000005" font-size="9.5" fill="#475569" text-anchor="middle">Ручн.</text>
+<circle cx="729.6" cy="223.40000000000003" r="28.755" fill="#16a34a" stroke="#0f172a" stroke-width="1.8"/>
+<text x="729.6" y="184.35000000000002" font-size="10.5" fill="#16a34a" text-anchor="middle" font-weight="700">L2</text>
+<text x="729.6" y="164.82500000000005" font-size="9.5" fill="#475569" text-anchor="middle">Обрат.</text>
+<circle cx="829.0" cy="223.40000000000003" r="28.755" fill="#dc2626" stroke="#0f172a" stroke-width="1.8"/>
+<text x="829.0" y="184.35000000000002" font-size="10.5" fill="#dc2626" text-anchor="middle" font-weight="700">L3</text>
+<text x="829.0" y="164.82500000000005" font-size="9.5" fill="#475569" text-anchor="middle">Авария</text>
+<circle cx="197.10000000000002" cy="223.40000000000003" r="13" fill="#166534" stroke="#fff" stroke-width="2"/>
+<text x="197.10000000000002" y="227.90000000000003" font-size="13" fill="#fff" text-anchor="middle" font-weight="700">11</text>
+<rect x="250.35000000000002" y="851.75" width="56.8" height="49.699999999999996" rx="2" fill="#94a3b8" stroke="#334155" stroke-width="1.5"/>
+<text x="278.75" y="919.2" font-size="11" fill="#0f172a" text-anchor="middle" font-weight="700">PG1</text>
+<text x="278.75" y="940.5" font-size="10" fill="#475569" text-anchor="middle">Трубка</text>
+<rect x="356.85" y="851.75" width="56.8" height="49.699999999999996" rx="2" fill="#94a3b8" stroke="#334155" stroke-width="1.5"/>
+<text x="385.25" y="919.2" font-size="11" fill="#0f172a" text-anchor="middle" font-weight="700">PG2</text>
+<text x="385.25" y="940.5" font-size="10" fill="#475569" text-anchor="middle">Поплавок</text>
+<rect x="463.35" y="851.75" width="56.8" height="49.699999999999996" rx="2" fill="#94a3b8" stroke="#334155" stroke-width="1.5"/>
+<text x="491.75" y="919.2" font-size="11" fill="#0f172a" text-anchor="middle" font-weight="700">PG3</text>
+<text x="491.75" y="940.5" font-size="10" fill="#475569" text-anchor="middle">Ввод 220В</text>
+<rect x="569.85" y="851.75" width="56.8" height="49.699999999999996" rx="2" fill="#94a3b8" stroke="#334155" stroke-width="1.5"/>
+<text x="598.25" y="919.2" font-size="11" fill="#0f172a" text-anchor="middle" font-weight="700">PG4</text>
+<text x="598.25" y="940.5" font-size="10" fill="#475569" text-anchor="middle">К1 Прям.</text>
+<rect x="676.35" y="851.75" width="56.8" height="49.699999999999996" rx="2" fill="#94a3b8" stroke="#334155" stroke-width="1.5"/>
+<text x="704.75" y="919.2" font-size="11" fill="#0f172a" text-anchor="middle" font-weight="700">PG5</text>
+<text x="704.75" y="940.5" font-size="10" fill="#475569" text-anchor="middle">К2 Обр.</text>
+<rect x="782.85" y="851.75" width="56.8" height="49.699999999999996" rx="2" fill="#94a3b8" stroke="#334155" stroke-width="1.5"/>
+<text x="811.25" y="919.2" font-size="11" fill="#0f172a" text-anchor="middle" font-weight="700">PG6</text>
+<text x="811.25" y="940.5" font-size="10" fill="#475569" text-anchor="middle">Лампа</text>
+<circle cx="225.5" cy="876.5999999999999" r="13" fill="#475569" stroke="#fff" stroke-width="2"/>
+<text x="225.5" y="881.0999999999999" font-size="13" fill="#fff" text-anchor="middle" font-weight="700">12</text>
+<line x1="154.5" y1="152.40000000000003" x2="935.5" y2="152.40000000000003" stroke="#475569" stroke-width="1.5"/>
+<text x="545.0" y="138.20000000000005" font-size="13" fill="#0f172a" text-anchor="middle" font-weight="700">220 мм (с ушами 253 мм)</text>
+<line x1="999.4" y1="851.75" x2="999.4" y2="248.25" stroke="#475569" stroke-width="1.5"/>
+<text x="1017.15" y="550.0" font-size="13" font-weight="700" fill="#0f172a" text-anchor="middle" transform="rotate(90 1017.15 550.0)">170 мм (высота 72+8 мм)</text>
+<rect x="40" y="1005" width="960" height="100" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+<text x="520" y="1038" font-size="14.5" fill="#0f172a" text-anchor="middle" font-weight="700">КРЫШКА КОРПУСА (enclosure_lid.stl, 220 × 170 × 8 мм) — ПОЛНОСТЬЮ ГЛУХАЯ</text>
+<text x="520" y="1064" font-size="13" fill="#334155" text-anchor="middle">На крышке нет никаких отверстий и проводов (только 6 потайных винтов M3 по периметру).</text>
+<text x="520" y="1086" font-size="12.5" fill="#166534" text-anchor="middle" font-weight="700">При обслуживании крышка снимается целиком. Всё управление (S1–S3) и индикация (L1–L3) — на верхней стенке основания.</text>
+<rect x="1090" y="98" width="675" height="495" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+<rect x="1090" y="98" width="675" height="38" rx="8" fill="#1e293b" stroke="none" stroke-width="0"/>
+<text x="1427" y="122" font-size="15" fill="#fff" text-anchor="middle" font-weight="700">СПЕЦИФИКАЦИЯ ПОЗИЦИЙ (①–⑫)</text>
+<circle cx="1122" cy="160" r="13" fill="#15803d" stroke="#fff" stroke-width="2"/>
+<text x="1122" y="164.5" font-size="13" fill="#fff" text-anchor="middle" font-weight="700">1</text>
+<text x="1148" y="164" font-size="13.5" fill="#0f172a" text-anchor="start" font-weight="700">Макетка FR-4 70×90 мм</text>
+<text x="1395" y="164" font-size="12.5" fill="#475569" text-anchor="start">4 стойки M2.5/M3 (шаг 64×84)</text>
+<line x1="1110" y1="176" x2="1745" y2="176" stroke="#f1f5f9" stroke-width="1"/>
+<circle cx="1122" cy="196" r="13" fill="#0f766e" stroke="#fff" stroke-width="2"/>
+<text x="1122" y="200.5" font-size="13" fill="#fff" text-anchor="middle" font-weight="700">2</text>
+<text x="1148" y="200" font-size="13.5" fill="#0f172a" text-anchor="start" font-weight="700">ESP32 DevKit</text>
+<text x="1395" y="200" font-size="12.5" fill="#475569" text-anchor="start">Напаять на гребёнки (USB вверх)</text>
+<line x1="1110" y1="212" x2="1745" y2="212" stroke="#f1f5f9" stroke-width="1"/>
+<circle cx="1122" cy="232" r="13" fill="#9a3412" stroke="#fff" stroke-width="2"/>
+<text x="1122" y="236.5" font-size="13" fill="#fff" text-anchor="middle" font-weight="700">3</text>
+<text x="1148" y="236" font-size="13.5" fill="#0f172a" text-anchor="start" font-weight="700">БП Mean Well IRM-10-5</text>
+<text x="1395" y="236" font-size="12.5" fill="#475569" text-anchor="start">5 В / 2 А, впаять в макетку</text>
+<line x1="1110" y1="248" x2="1745" y2="248" stroke="#f1f5f9" stroke-width="1"/>
+<circle cx="1122" cy="268" r="13" fill="#0369a1" stroke="#fff" stroke-width="2"/>
+<text x="1122" y="272.5" font-size="13" fill="#fff" text-anchor="middle" font-weight="700">4</text>
+<text x="1148" y="272" font-size="13.5" fill="#0f172a" text-anchor="start" font-weight="700">Датчик XGZP6847D</text>
+<text x="1395" y="272" font-size="12.5" fill="#475569" text-anchor="start">0–40 кПа I2C, штуцер ВНИЗ!</text>
+<line x1="1110" y1="284" x2="1745" y2="284" stroke="#f1f5f9" stroke-width="1"/>
+<circle cx="1122" cy="304" r="13" fill="#ea580c" stroke="#fff" stroke-width="2"/>
+<text x="1122" y="308.5" font-size="13" fill="#fff" text-anchor="middle" font-weight="700">5</text>
+<text x="1148" y="308" font-size="13.5" fill="#0f172a" text-anchor="start" font-weight="700">Обвязка (4,7к×2, 470мкФ)</text>
+<text x="1395" y="308" font-size="12.5" fill="#475569" text-anchor="start">Подтяжки I2C + фильтр у VIN</text>
+<line x1="1110" y1="320" x2="1745" y2="320" stroke="#f1f5f9" stroke-width="1"/>
+<circle cx="1122" cy="340" r="13" fill="#1e3a8a" stroke="#fff" stroke-width="2"/>
+<text x="1122" y="344.5" font-size="13" fill="#fff" text-anchor="middle" font-weight="700">6</text>
+<text x="1148" y="344" font-size="13.5" fill="#0f172a" text-anchor="start" font-weight="700">Модуль 2 реле 5 В</text>
+<text x="1395" y="344" font-size="12.5" fill="#475569" text-anchor="start">4 стойки (шаг 44.5×33.5)</text>
+<line x1="1110" y1="356" x2="1745" y2="356" stroke="#f1f5f9" stroke-width="1"/>
+<circle cx="1122" cy="376" r="13" fill="#ca8a04" stroke="#fff" stroke-width="2"/>
+<text x="1122" y="380.5" font-size="13" fill="#fff" text-anchor="middle" font-weight="700">7</text>
+<text x="1148" y="380" font-size="13.5" fill="#0f172a" text-anchor="start" font-weight="700">RC-снабберы × 2 шт.</text>
+<text x="1395" y="380" font-size="12.5" fill="#475569" text-anchor="start">100 Ом + 0,1 мкФ X2 (на К1, К2)</text>
+<line x1="1110" y1="392" x2="1745" y2="392" stroke="#f1f5f9" stroke-width="1"/>
+<circle cx="1122" cy="412" r="13" fill="#dc2626" stroke="#fff" stroke-width="2"/>
+<text x="1122" y="416.5" font-size="13" fill="#fff" text-anchor="middle" font-weight="700">8</text>
+<text x="1148" y="416" font-size="13.5" fill="#0f172a" text-anchor="start" font-weight="700">Предохранитель F1 1 А</text>
+<text x="1395" y="416" font-size="12.5" fill="#475569" text-anchor="start">5×20 мм на проводе до БП</text>
+<line x1="1110" y1="428" x2="1745" y2="428" stroke="#f1f5f9" stroke-width="1"/>
+<circle cx="1122" cy="448" r="13" fill="#0f172a" stroke="#fff" stroke-width="2"/>
+<text x="1122" y="452.5" font-size="13" fill="#fff" text-anchor="middle" font-weight="700">9</text>
+<text x="1148" y="452" font-size="13.5" fill="#0f172a" text-anchor="start" font-weight="700">Колодка TB-1512 (13–24)</text>
+<text x="1395" y="452" font-size="12.5" fill="#475569" text-anchor="start">Ввод, К1, К2, лампа аварии</text>
+<line x1="1110" y1="464" x2="1745" y2="464" stroke="#f1f5f9" stroke-width="1"/>
+<circle cx="1122" cy="484" r="13" fill="#0f172a" stroke="#fff" stroke-width="2"/>
+<text x="1122" y="488.5" font-size="13" fill="#fff" text-anchor="middle" font-weight="700">10</text>
+<text x="1148" y="488" font-size="13.5" fill="#0f172a" text-anchor="start" font-weight="700">Колодка TB-1512 (1–12)</text>
+<text x="1395" y="488" font-size="12.5" fill="#475569" text-anchor="start">Тумблеры S1–S3, лампы, кл. 6</text>
+<line x1="1110" y1="500" x2="1745" y2="500" stroke="#f1f5f9" stroke-width="1"/>
+<circle cx="1122" cy="520" r="13" fill="#166534" stroke="#fff" stroke-width="2"/>
+<text x="1122" y="524.5" font-size="13" fill="#fff" text-anchor="middle" font-weight="700">11</text>
+<text x="1148" y="524" font-size="13.5" fill="#0f172a" text-anchor="start" font-weight="700">S1–S3 + лампы L1–L3</text>
+<text x="1395" y="524" font-size="12.5" fill="#475569" text-anchor="start">Верхн. стенка (+колпачки KCD!)</text>
+<line x1="1110" y1="536" x2="1745" y2="536" stroke="#f1f5f9" stroke-width="1"/>
+<circle cx="1122" cy="556" r="13" fill="#475569" stroke="#fff" stroke-width="2"/>
+<text x="1122" y="560.5" font-size="13" fill="#fff" text-anchor="middle" font-weight="700">12</text>
+<text x="1148" y="560" font-size="13.5" fill="#0f172a" text-anchor="start" font-weight="700">Гермовводы PG9 × 6 шт.</text>
+<text x="1395" y="560" font-size="12.5" fill="#475569" text-anchor="start">Отв. Ø15,4 мм (строго снизу!)</text>
+<line x1="1110" y1="572" x2="1745" y2="572" stroke="#f1f5f9" stroke-width="1"/>
+<rect x="1090" y="618" width="675" height="495" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+<rect x="1090" y="618" width="675" height="38" rx="8" fill="#0f766e" stroke="none" stroke-width="0"/>
+<text x="1427" y="642" font-size="15" fill="#fff" text-anchor="middle" font-weight="700">ПОШАГОВЫЙ ПОРЯДОК СБОРКИ</text>
+<text x="1112" y="684" font-size="13.5" fill="#0f766e" text-anchor="start" font-weight="700">Шаг 1. Печать и впайки</text>
+<text x="1112" y="702" font-size="12" fill="#334155" text-anchor="start">Напечатать base и lid из PETG/ASA (4–5 стен, без поддержек). Впаять паяльником</text>
+<text x="1112" y="718" font-size="12" fill="#334155" text-anchor="start">6 латунных гаек M3 в верхние стойки.</text>
+<text x="1112" y="737" font-size="13.5" fill="#0f766e" text-anchor="start" font-weight="700">Шаг 2. Фурнитура корпуса</text>
+<text x="1112" y="755" font-size="12" fill="#334155" text-anchor="start">Вкрутить 6 PG9 снизу. На верхнюю стенку: S1–S3 (с силиконовыми колпачками!)</text>
+<text x="1112" y="771" font-size="12" fill="#334155" text-anchor="start">слева и 3 лампы AD16 справа. Крышка пустая.</text>
+<text x="1112" y="790" font-size="13.5" fill="#0f766e" text-anchor="start" font-weight="700">Шаг 3. Пайка макетки ①</text>
+<text x="1112" y="808" font-size="12" fill="#334155" text-anchor="start">Впаять IRM-10-5, XGZP6847D (штуцером ВНИЗ!), 2 резистора 4,7 кОм</text>
+<text x="1112" y="824" font-size="12" fill="#334155" text-anchor="start">(SDA/SCL→3V3), 470 мкФ + 0,1 мкФ и ESP32.</text>
+<text x="1112" y="843" font-size="13.5" fill="#0f766e" text-anchor="start" font-weight="700">Шаг 4. Монтаж внутри</text>
+<text x="1112" y="861" font-size="12" fill="#334155" text-anchor="start">Прикрутить макетку ① и модуль реле ⑥ к стойкам. Прикрутить обе колодки TB-1512</text>
+<text x="1112" y="877" font-size="12" fill="#334155" text-anchor="start">(⑨ и ⑩) и RC-снабберы ⑦.</text>
+<text x="1112" y="896" font-size="13.5" fill="#0f766e" text-anchor="start" font-weight="700">Шаг 5. Силовая разводка</text>
+<text x="1112" y="914" font-size="12" fill="#334155" text-anchor="start">Развести 220 В проводом ПВ-3 1,0–1,5 мм² с наконечниками НШВИ: S1→S3→S2, R2</text>
+<text x="1112" y="930" font-size="12" fill="#334155" text-anchor="start">(NC2=К1, NO2=К2), R1 (авария), F1 1А.</text>
+<text x="1112" y="949" font-size="13.5" fill="#0f766e" text-anchor="start" font-weight="700">Шаг 6. Слаботочка (пайка)</text>
+<text x="1112" y="967" font-size="12" fill="#334155" text-anchor="start">Соединить +5В, GND, GPIO 25→IN1, GPIO 26→IN2 без Dupont (пайка + термоусадка).</text>
+<text x="1112" y="983" font-size="12" fill="#334155" text-anchor="start">Положить в сторону от 220 В.</text>
+<text x="1112" y="1002" font-size="13.5" fill="#0f766e" text-anchor="start" font-weight="700">Шаг 7. Тест на столе</text>
+<text x="1112" y="1020" font-size="12" fill="#334155" text-anchor="start">НЕ подключая компрессоры, залить esp32_controller.ino (CALIBRATION_ONLY=true).</text>
+<text x="1112" y="1036" font-size="12" fill="#334155" text-anchor="start">Проверить I2C, давление и лампочки.</text>
+<text x="1112" y="1055" font-size="13.5" fill="#0f766e" text-anchor="start" font-weight="700">Шаг 8. Лакировка и монтаж</text>
+<text x="1112" y="1073" font-size="12" fill="#334155" text-anchor="start">Заклеить штуцер датчика и USB! Покрыть платы лаком PLASTIK-71 в 2 слоя.</text>
+<text x="1112" y="1089" font-size="12" fill="#334155" text-anchor="start">Уложить шнур Ø3 мм в паз, закрутить 6 винтов M3.</text>
+</svg>
